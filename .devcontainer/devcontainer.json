@@ -1,0 +1,19 @@
+{
+    "name": "Boot.dev Learning Environment",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "postCreateCommand": ".devcontainer/scripts/install-bootdev.sh",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "golang.Go",
+                "ms-python.python",
+                "rust-lang.rust-analyzer"
+            ],
+            "settings": {
+                "editor.formatOnSave": true
+            }
+        }
+    }
+}
